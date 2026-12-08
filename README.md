@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Booki
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1500&center=true&vCenter=true&width=620&lines=Business+%26+Data+Analyst;Built+the+product.+Now+I+read+what+it's+hiding." />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1500&center=true&vCenter=true&width=620&lines=Business+%26+Data+Analyst;Built+the+product.;+Now+I+read+what+it's+hiding." />
 
 I've sat on both sides of the dashboard: making the numbers, then doubting them.
 📍 Vancouver, BC
